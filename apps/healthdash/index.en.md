@@ -6,6 +6,7 @@ author: Alan
 date: '2026-11-19'
 title: "My Health Dash"
 description: "Biomarker & Lab Trend Tracker"
+appStoreId: '6836687794'
 ---
 {% include lang-selector.md lang=page.lang file=page.fileId langs="en|zh-Hans" titles="English|简体中文" extension=".html" %}
 
@@ -31,7 +32,7 @@ My Health Dash is intended for personal health recordkeeping and informational r
 
 ## Download & Platforms
 
-This app has not been released yet and is currently preparing to launch on the App Store and Google Play.
+- [Download on the App Store](https://apps.apple.com/app/id6836687794)
 
 Supported Platforms: iOS (iPhone & iPad) · Android (Not Yet Released)
 

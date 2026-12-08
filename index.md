@@ -26,6 +26,7 @@ description: 应用下载中心
 </a>
 <div class="app-desc">本地优先的体检指标记录与趋势分析</div>
 <div class="app-links">
+<a href="https://apps.apple.com/app/id6836687794">App Store</a>
 </div>
 <div class="platform">iOS（iPhone 和 iPad）· Android（尚未发布，敬请期待）</div>
 </div>

@@ -6,6 +6,7 @@ author: Alan
 date: '2026-11-19'
 title: "健康看板 · My Health Dash"
 description: "体检指标记录与趋势分析"
+appStoreId: '6836687794'
 ---
 {% include lang-selector.md lang=page.lang file=page.fileId langs="en|zh-Hans" titles="English|简体中文" extension=".html" %}
 
@@ -31,7 +32,7 @@ description: "体检指标记录与趋势分析"
 
 ## 下载与支持平台
 
-应用目前尚未正式发布，正在准备上架 App Store 与 Google Play，敬请期待。
+- [前往 App Store 下载](https://apps.apple.com/app/id6836687794)
 
 支持平台：iOS（iPhone 和 iPad）· Android（尚未发布）
 
